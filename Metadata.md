@@ -13,3 +13,10 @@ Accessing this data is required.
 ### New Features:
 - `is_holiday`
 - `sports_event`
+- `weather`: sunny, rainy, cloudy, cold, etc.
+- `party_event`
+
+Maybe (using the `zipcode`):
+- `area_safety_score`
+- `area_economic_status`
+- `area_mean_income`
