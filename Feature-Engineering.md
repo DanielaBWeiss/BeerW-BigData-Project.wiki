@@ -37,6 +37,6 @@ Create the following:
 - `day_of_week` (Monday through Sunday)
 - `period_of_day` (breakfast, lunch, afternoon, dinner, hangout, night)
 - `is_weekend` (boolean)
-- `happy_hour`
+- `happy_hour` (having both `order_time_start` & `order_time_close` would help here greatly)
 
 Some occasions occur more often on specific times.
