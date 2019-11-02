@@ -1,8 +1,8 @@
 # Introduction
 
-This is our Data-Science project, in collabortation with the Israeli start-up `WeissBeerger` a.k.a. [Beverage Analytics](https://beverageanalytics.io/) - The leading Internet of Things (IoT) & Big Data Solutions for bars, breweries and soft drinks manufacturers.
+This is our Data-Science project, in collabortation with the Israeli start-up `BeerW` a.k.a. [Beverage Analytics](https://beverageanalytics.io/) - The leading Internet of Things (IoT) & Big Data Solutions for bars, breweries and soft drinks manufacturers.
 
-WeissBeerger securely connects its clients' point of sale systems and lot sensors to the Beverage Analytics cloud so that the bar's data can start to be analyzed.  
+BeerW securely connects its clients' point of sale systems and lot sensors to the Beverage Analytics cloud so that the bar's data can start to be analyzed.  
 We, serving as a data-science group, are requested to draw insights from this data (once it's been anonymized).  
 
 ## Task
