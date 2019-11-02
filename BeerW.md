@@ -1,9 +1,7 @@
 # Introduction
 
-This is our Data-Science project, in collabortation with the Israeli start-up `BeerW` a.k.a. [Beverage Analytics](https://beverageanalytics.io/) - The leading Internet of Things (IoT) & Big Data Solutions for bars, breweries and soft drinks manufacturers.
-
-BeerW securely connects its clients' point of sale systems and lot sensors to the Beverage Analytics cloud so that the bar's data can start to be analyzed.  
-We, serving as a data-science group, are requested to draw insights from this data (once it's been anonymized).  
+This is our Data-Science project, in collabortation with the `BeerW`.  
+We, serving as a data-science group, are requested to draw insights from this the company's data (once it's been anonymized).  
 
 ## Task
 Our main prediction task for the project is `occasion prediction`, out of the pre-defined occasions, we have to develop a model that is able to predict (with high accuracy) the table's occasion (why did the consumer come here?), given the table's order data.  
